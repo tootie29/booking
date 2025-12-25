@@ -635,11 +635,6 @@
                         },
                         isSubmitting ? 'Submitting…' : 'Book a Pickup'
                     ),
-                    h(
-                        'p',
-                        { className: 'rm-booking__help' },
-                        `Need help? Contact ${data.supportEmail || 'our team'}`
-                    )
                 ),
                 h(
                     'div',
